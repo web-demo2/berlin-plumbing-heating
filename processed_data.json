@@ -1,0 +1,76 @@
+{
+  "business": {
+    "name": "Berlin Plumbing & Heating Solutions",
+    "rating": 5,
+    "review_count": 3,
+    "address": "Schönleinstraße 18, 10967 Berlin, Germany",
+    "phone": "+49 1573 5991648",
+    "website": "",
+    "category": "Plumber",
+    "description": null,
+    "opening_hours": [
+      {
+        "day": "Monday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Thursday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Friday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Open 24 hours"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "latitude": 52.4906758,
+    "longitude": 13.4197362
+  },
+  "images": [
+    {
+      "filename": "business_photo_0.jpg",
+      "url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gzxuG_24z2pr5eUDipO7Fg&cb_client=search.gws-prod.gps&w=1920&h=1129&yaw=297.87906&pitch=0&thumbfov=100"
+    }
+  ],
+  "reviews": [
+    {
+      "name": "IROKO MAUSE",
+      "photo_filename": "reviewer_0.jpg",
+      "photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWP8F-B7nq6qrIwOFjQyYxQ1ypNAXSwlndZw2D6guf9NjrxhDY=s1920-c-rp-mo-br100",
+      "text": "Good  plumber  tested and trusted",
+      "stars": 5,
+      "date": "2025-10-24"
+    },
+    {
+      "name": "Sumon Haque",
+      "photo_filename": "reviewer_1.jpg",
+      "photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUOO3V2wVFlpjyaOaUl-4WZfs3VSZMwAteYIa5mGeVCsaR-mgg=s1920-c-rp-mo-br100",
+      "text": null,
+      "stars": 5,
+      "date": "2025-09-04"
+    },
+    {
+      "name": "Zubair Akrm",
+      "photo_filename": "reviewer_2.jpg",
+      "photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX7VRfPuAAzEPcvfO6MYLHRm-UIednT7zIQjFKNdbzU6wuEH6Jm=s1920-c-rp-mo-ba12-br100",
+      "text": "good",
+      "stars": 5,
+      "date": "2025-07-16"
+    }
+  ]
+}
